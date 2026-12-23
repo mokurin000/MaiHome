@@ -62,7 +62,7 @@ LinluDX 为 ito 贴膜(观感会比蚀刻玻璃差一些)，老板在坐牢
 | [Sentakki]    | ✔️    | ✔️              | ✔️       | 净室实现         | 见Discord群置顶  |
 | [AstroDX]     | ✔️    | ✔️              | ❌       | 净室实现         | 开源模拟器       |
 | `******DX`    | ✔️    | ✔️              | ❌       | 非官方移动端移植 | 需邀请制访问     |
-| [MajdataPlay] | ❌    | ❌              | ✔️       | 净室实现         | 开源谱面播放工具 |
+| [MajdataPlay] |  ✔️  | ✔️              | ✔️       | 净室实现         | 开源谱面播放工具 |
 | segatools     | ❌    | ❌              | ✔️       | 加载器/模拟器    | 需非授权游戏数据 |
 | Sinmai        | ❌    | ❌              | ✔️       | 官方实现         | NB2HI4DTHIXS64DFOJTG64TNMFUS4ZLWNFWGYZLBNNSXELTDN5WS63LBNZ2WC3BP |
 
